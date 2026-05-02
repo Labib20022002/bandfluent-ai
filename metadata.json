@@ -1,0 +1,12 @@
+{
+  "name": "BandFluent AI",
+  "description": "An AI-powered IELTS Speaking practice platform featuring realistic mock tests and instant band-score feedback.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "AI-powered language assessment",
+    "Speech-to-text integration",
+    "Real-time IELTS examiner simulation"
+  ]
+}
